@@ -1,0 +1,1968 @@
+{
+  "medicines": {
+    "acetaminophen": {
+      "generic_name": "Acetaminophen",
+      "brand_names": [
+        "Tylenol",
+        "Panadol",
+        "Excedrin (combination)"
+      ],
+      "category": "Analgesic/Antipyretic",
+      "indications": [
+        "Pain relief (mild to moderate)",
+        "Fever reduction",
+        "Headache",
+        "Muscle aches",
+        "Arthritis pain",
+        "Toothache"
+      ],
+      "purpose": "Analgesic and antipyretic - reduces pain and fever by inhibiting prostaglandin synthesis in the brain",
+      "precautions": [
+        "Do not exceed 4000mg in 24 hours",
+        "Avoid if allergic to acetaminophen",
+        "Use caution with liver disease",
+        "Limit alcohol consumption while taking",
+        "Not suitable for children under 2 months without medical advice"
+      ],
+      "age_restrictions": {
+        "min_age_months": 2,
+        "pediatric_dosing": "10-15mg/kg every 4-6 hours",
+        "adult_dosing": "325-650mg every 4-6 hours, max 4000mg/day"
+      },
+      "gender_considerations": [
+        "Safe during pregnancy (Category B)",
+        "Safe while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Rare at therapeutic doses",
+        "Nausea (uncommon)",
+        "Skin rash (rare)"
+      ],
+      "serious_warnings": [
+        "Liver damage with overdose",
+        "Severe skin reactions (rare)"
+      ]
+    },
+    "ibuprofen": {
+      "generic_name": "Ibuprofen",
+      "brand_names": [
+        "Advil",
+        "Motrin",
+        "Nuprin"
+      ],
+      "category": "NSAID",
+      "indications": [
+        "Pain relief (mild to moderate)",
+        "Inflammation reduction",
+        "Fever reduction",
+        "Headache",
+        "Menstrual cramps",
+        "Back pain",
+        "Arthritis",
+        "Muscle strains"
+      ],
+      "purpose": "NSAID - reduces pain, inflammation, and fever by inhibiting COX enzymes",
+      "precautions": [
+        "Take with food to reduce stomach upset",
+        "Avoid if allergic to NSAIDs or aspirin",
+        "Use caution with kidney disease",
+        "Use caution with heart disease",
+        "Not for children under 6 months",
+        "Avoid in third trimester of pregnancy"
+      ],
+      "age_restrictions": {
+        "min_age_months": 6,
+        "pediatric_dosing": "5-10mg/kg every 6-8 hours",
+        "adult_dosing": "200-400mg every 4-6 hours, max 1200mg/day OTC"
+      },
+      "gender_considerations": [
+        "Avoid in third trimester of pregnancy",
+        "Use caution while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Stomach upset",
+        "Nausea",
+        "Dizziness",
+        "Headache"
+      ],
+      "serious_warnings": [
+        "GI bleeding",
+        "Kidney problems",
+        "Heart attack/stroke risk",
+        "Liver problems"
+      ]
+    },
+    "naproxen": {
+      "generic_name": "Naproxen",
+      "brand_names": [
+        "Aleve",
+        "Naprosyn"
+      ],
+      "category": "NSAID",
+      "indications": [
+        "Pain relief",
+        "Inflammation",
+        "Fever",
+        "Arthritis",
+        "Menstrual cramps",
+        "Back pain",
+        "Headache"
+      ],
+      "purpose": "Long-acting NSAID that reduces pain, inflammation, and fever",
+      "precautions": [
+        "Take with food",
+        "Avoid if allergic to NSAIDs",
+        "Use caution with heart/kidney disease",
+        "Not for children under 12"
+      ],
+      "age_restrictions": {
+        "min_age_months": 144,
+        "pediatric_dosing": "Not recommended under 12",
+        "adult_dosing": "220mg every 8-12 hours, max 660mg/day OTC"
+      },
+      "gender_considerations": [
+        "Avoid in pregnancy",
+        "Use caution while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Stomach upset",
+        "Heartburn",
+        "Dizziness"
+      ],
+      "serious_warnings": [
+        "GI bleeding",
+        "Cardiovascular risk",
+        "Kidney problems"
+      ]
+    },
+    "aspirin": {
+      "generic_name": "Aspirin",
+      "brand_names": [
+        "Bayer",
+        "Bufferin",
+        "Ecotrin"
+      ],
+      "category": "NSAID/Antiplatelet",
+      "indications": [
+        "Pain relief",
+        "Fever reduction",
+        "Heart attack prevention",
+        "Stroke prevention",
+        "Inflammation"
+      ],
+      "purpose": "NSAID with antiplatelet effects - reduces pain, fever, and prevents blood clots",
+      "precautions": [
+        "Take with food",
+        "Avoid if allergic to salicylates",
+        "Not for children under 16 (Reye's syndrome risk)",
+        "Blood thinning effects"
+      ],
+      "age_restrictions": {
+        "min_age_months": 192,
+        "pediatric_dosing": "Not recommended under 16",
+        "adult_dosing": "325-650mg every 4 hours for pain, 81mg daily for heart protection"
+      },
+      "gender_considerations": [
+        "Use caution in pregnancy",
+        "Safe while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Stomach irritation",
+        "Heartburn",
+        "Nausea"
+      ],
+      "serious_warnings": [
+        "GI bleeding",
+        "Reye's syndrome in children",
+        "Increased bleeding risk"
+      ]
+    },
+    "diphenhydramine": {
+      "generic_name": "Diphenhydramine",
+      "brand_names": [
+        "Benadryl",
+        "Sominex"
+      ],
+      "category": "Antihistamine",
+      "indications": [
+        "Allergic reactions",
+        "Hay fever",
+        "Common cold symptoms",
+        "Motion sickness",
+        "Insomnia (short-term)",
+        "Itching",
+        "Hives"
+      ],
+      "purpose": "Antihistamine - blocks histamine H1 receptors to reduce allergic symptoms and cause sedation",
+      "precautions": [
+        "May cause drowsiness",
+        "Avoid alcohol",
+        "Use caution when driving",
+        "Not for children under 2 years",
+        "Use caution in elderly (fall risk)",
+        "Avoid with glaucoma, enlarged prostate"
+      ],
+      "age_restrictions": {
+        "min_age_months": 24,
+        "pediatric_dosing": "5mg/kg/day divided every 6-8 hours",
+        "adult_dosing": "25-50mg every 4-6 hours, max 300mg/day"
+      },
+      "gender_considerations": [
+        "Generally safe in pregnancy (Category B)",
+        "Use caution while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Drowsiness",
+        "Dry mouth",
+        "Dizziness",
+        "Nausea",
+        "Constipation"
+      ],
+      "serious_warnings": [
+        "Severe sedation",
+        "Respiratory depression (rare)",
+        "Anticholinergic toxicity"
+      ]
+    },
+    "loratadine": {
+      "generic_name": "Loratadine",
+      "brand_names": [
+        "Claritin",
+        "Alavert"
+      ],
+      "category": "Non-sedating Antihistamine",
+      "indications": [
+        "Seasonal allergies",
+        "Year-round allergies",
+        "Hay fever",
+        "Runny nose",
+        "Sneezing",
+        "Itchy eyes",
+        "Hives"
+      ],
+      "purpose": "Non-sedating antihistamine - blocks histamine H1 receptors without crossing blood-brain barrier",
+      "precautions": [
+        "Generally well tolerated",
+        "Use caution with liver disease",
+        "Not for children under 2 years"
+      ],
+      "age_restrictions": {
+        "min_age_months": 24,
+        "pediatric_dosing": "5mg once daily (2-5 years), 10mg once daily (6+ years)",
+        "adult_dosing": "10mg once daily"
+      },
+      "gender_considerations": [
+        "Generally safe in pregnancy (Category B)",
+        "Safe while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Headache",
+        "Fatigue",
+        "Dry mouth"
+      ],
+      "serious_warnings": [
+        "Rare allergic reactions"
+      ]
+    },
+    "cetirizine": {
+      "generic_name": "Cetirizine",
+      "brand_names": [
+        "Zyrtec",
+        "Reactine"
+      ],
+      "category": "Non-sedating Antihistamine",
+      "indications": [
+        "Allergies",
+        "Hay fever",
+        "Hives",
+        "Itching",
+        "Runny nose",
+        "Watery eyes"
+      ],
+      "purpose": "Second-generation antihistamine with minimal sedation",
+      "precautions": [
+        "May cause mild drowsiness",
+        "Adjust dose with kidney disease",
+        "Not for infants under 6 months"
+      ],
+      "age_restrictions": {
+        "min_age_months": 6,
+        "pediatric_dosing": "2.5mg once daily (6-23 months), 5mg once daily (2-5 years)",
+        "adult_dosing": "10mg once daily"
+      },
+      "gender_considerations": [
+        "Safe in pregnancy",
+        "Safe while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Drowsiness",
+        "Dry mouth",
+        "Fatigue"
+      ],
+      "serious_warnings": [
+        "Rare but serious allergic reactions"
+      ]
+    },
+    "fexofenadine": {
+      "generic_name": "Fexofenadine",
+      "brand_names": [
+        "Allegra"
+      ],
+      "category": "Non-sedating Antihistamine",
+      "indications": [
+        "Seasonal allergies",
+        "Chronic hives",
+        "Runny nose",
+        "Sneezing",
+        "Itchy eyes"
+      ],
+      "purpose": "Third-generation antihistamine with no sedation",
+      "precautions": [
+        "Generally well tolerated",
+        "Avoid with fruit juices (reduces absorption)",
+        "Not for children under 2"
+      ],
+      "age_restrictions": {
+        "min_age_months": 24,
+        "pediatric_dosing": "30mg twice daily (2-11 years)",
+        "adult_dosing": "180mg once daily or 60mg twice daily"
+      },
+      "gender_considerations": [
+        "Safe in pregnancy",
+        "Safe while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Headache",
+        "Back pain",
+        "Cough"
+      ],
+      "serious_warnings": [
+        "Minimal serious effects"
+      ]
+    },
+    "dextromethorphan": {
+      "generic_name": "Dextromethorphan",
+      "brand_names": [
+        "Robitussin DM",
+        "Delsym",
+        "Mucinex DM"
+      ],
+      "category": "Cough Suppressant",
+      "indications": [
+        "Dry cough",
+        "Non-productive cough",
+        "Cold-related cough"
+      ],
+      "purpose": "Cough suppressant - acts on cough center in the brain to reduce cough reflex",
+      "precautions": [
+        "Not for productive cough with mucus",
+        "Avoid with MAO inhibitors",
+        "Not for children under 4 years",
+        "High doses can cause hallucinations"
+      ],
+      "age_restrictions": {
+        "min_age_months": 48,
+        "pediatric_dosing": "15mg every 4 hours (4-6 years), 30mg every 4 hours (6-12 years)",
+        "adult_dosing": "15-30mg every 4 hours, max 120mg/day"
+      },
+      "gender_considerations": [
+        "Generally safe in pregnancy",
+        "Safe while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Dizziness",
+        "Nausea",
+        "Drowsiness"
+      ],
+      "serious_warnings": [
+        "Serotonin syndrome with SSRIs",
+        "Abuse potential at high doses"
+      ]
+    },
+    "guaifenesin": {
+      "generic_name": "Guaifenesin",
+      "brand_names": [
+        "Mucinex",
+        "Robitussin"
+      ],
+      "category": "Expectorant",
+      "indications": [
+        "Productive cough",
+        "Chest congestion",
+        "Mucus buildup"
+      ],
+      "purpose": "Expectorant - helps thin and loosen mucus in airways",
+      "precautions": [
+        "Drink plenty of fluids",
+        "Not for persistent cough",
+        "Generally safe"
+      ],
+      "age_restrictions": {
+        "min_age_months": 48,
+        "pediatric_dosing": "100-200mg every 4 hours (4-12 years)",
+        "adult_dosing": "200-400mg every 4 hours, max 2400mg/day"
+      },
+      "gender_considerations": [
+        "Safe in pregnancy",
+        "Safe while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Nausea",
+        "Dizziness",
+        "Headache"
+      ],
+      "serious_warnings": [
+        "Generally safe medication"
+      ]
+    },
+    "pseudoephedrine": {
+      "generic_name": "Pseudoephedrine",
+      "brand_names": [
+        "Sudafed",
+        "Claritin-D"
+      ],
+      "category": "Decongestant",
+      "indications": [
+        "Nasal congestion",
+        "Sinus congestion",
+        "Cold symptoms"
+      ],
+      "purpose": "Decongestant - shrinks blood vessels in nasal passages",
+      "precautions": [
+        "May increase blood pressure",
+        "Avoid with heart conditions",
+        "Can cause insomnia",
+        "ID required for purchase"
+      ],
+      "age_restrictions": {
+        "min_age_months": 48,
+        "pediatric_dosing": "15mg every 6 hours (4-6 years)",
+        "adult_dosing": "60mg every 4-6 hours, max 240mg/day"
+      },
+      "gender_considerations": [
+        "Use caution in pregnancy",
+        "Safe while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Nervousness",
+        "Insomnia",
+        "Dizziness"
+      ],
+      "serious_warnings": [
+        "Hypertension",
+        "Heart palpitations",
+        "Stroke risk"
+      ]
+    },
+    "omeprazole": {
+      "generic_name": "Omeprazole",
+      "brand_names": [
+        "Prilosec",
+        "Zegerid"
+      ],
+      "category": "Proton Pump Inhibitor",
+      "indications": [
+        "Heartburn",
+        "Acid reflux",
+        "GERD",
+        "Stomach ulcers"
+      ],
+      "purpose": "Reduces stomach acid production by blocking proton pumps",
+      "precautions": [
+        "Take before meals",
+        "Long-term use may affect nutrient absorption",
+        "Not for immediate relief"
+      ],
+      "age_restrictions": {
+        "min_age_months": 12,
+        "pediatric_dosing": "Weight-based dosing",
+        "adult_dosing": "20mg once daily, max 14 days without medical supervision"
+      },
+      "gender_considerations": [
+        "Safe in pregnancy",
+        "Safe while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Headache",
+        "Nausea",
+        "Diarrhea"
+      ],
+      "serious_warnings": [
+        "Bone fracture risk with long-term use",
+        "C. diff infection risk"
+      ]
+    },
+    "famotidine": {
+      "generic_name": "Famotidine",
+      "brand_names": [
+        "Pepcid",
+        "Pepcid AC"
+      ],
+      "category": "H2 Receptor Blocker",
+      "indications": [
+        "Heartburn",
+        "Acid indigestion",
+        "Sour stomach"
+      ],
+      "purpose": "Reduces stomach acid by blocking histamine H2 receptors",
+      "precautions": [
+        "Generally safe",
+        "Adjust dose with kidney disease"
+      ],
+      "age_restrictions": {
+        "min_age_months": 12,
+        "pediatric_dosing": "0.5mg/kg twice daily",
+        "adult_dosing": "20mg twice daily or 40mg at bedtime"
+      },
+      "gender_considerations": [
+        "Safe in pregnancy",
+        "Safe while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Headache",
+        "Dizziness",
+        "Constipation"
+      ],
+      "serious_warnings": [
+        "Generally safe medication"
+      ]
+    },
+    "loperamide": {
+      "generic_name": "Loperamide",
+      "brand_names": [
+        "Imodium",
+        "Kaopectate"
+      ],
+      "category": "Anti-diarrheal",
+      "indications": [
+        "Diarrhea",
+        "Traveler's diarrhea",
+        "IBS with diarrhea"
+      ],
+      "purpose": "Slows gut motility to reduce diarrhea",
+      "precautions": [
+        "Not for bacterial infections",
+        "Don't exceed recommended dose",
+        "Not for children under 2"
+      ],
+      "age_restrictions": {
+        "min_age_months": 24,
+        "pediatric_dosing": "Weight-based dosing",
+        "adult_dosing": "4mg initially, then 2mg after each loose stool, max 16mg/day"
+      },
+      "gender_considerations": [
+        "Safe in pregnancy",
+        "Safe while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Constipation",
+        "Dizziness",
+        "Nausea"
+      ],
+      "serious_warnings": [
+        "Megacolon risk with overdose",
+        "Can worsen infectious diarrhea"
+      ]
+    },
+    "bismuth_subsalicylate": {
+      "generic_name": "Bismuth Subsalicylate",
+      "brand_names": [
+        "Pepto-Bismol",
+        "Kaopectate"
+      ],
+      "category": "Anti-diarrheal/Antacid",
+      "indications": [
+        "Diarrhea",
+        "Nausea",
+        "Upset stomach",
+        "Heartburn"
+      ],
+      "purpose": "Coats stomach lining and has anti-inflammatory effects",
+      "precautions": [
+        "May cause black stool/tongue",
+        "Contains salicylate",
+        "Not with aspirin allergy"
+      ],
+      "age_restrictions": {
+        "min_age_months": 144,
+        "pediatric_dosing": "Not recommended under 12",
+        "adult_dosing": "525mg every 30 minutes to 1 hour as needed, max 4.2g/day"
+      },
+      "gender_considerations": [
+        "Avoid in pregnancy",
+        "Use caution while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Black stool",
+        "Black tongue",
+        "Constipation"
+      ],
+      "serious_warnings": [
+        "Reye's syndrome risk in children",
+        "Salicylate toxicity"
+      ]
+    },
+    "simethicone": {
+      "generic_name": "Simethicone",
+      "brand_names": [
+        "Gas-X",
+        "Mylicon"
+      ],
+      "category": "Anti-gas",
+      "indications": [
+        "Gas",
+        "Bloating",
+        "Abdominal discomfort from gas"
+      ],
+      "purpose": "Breaks up gas bubbles in the digestive tract",
+      "precautions": [
+        "Generally safe",
+        "No significant drug interactions"
+      ],
+      "age_restrictions": {
+        "min_age_months": 0,
+        "pediatric_dosing": "20mg four times daily",
+        "adult_dosing": "40-125mg four times daily after meals and at bedtime"
+      },
+      "gender_considerations": [
+        "Safe in pregnancy",
+        "Safe while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Generally none"
+      ],
+      "serious_warnings": [
+        "Very safe medication"
+      ]
+    },
+    "melatonin": {
+      "generic_name": "Melatonin",
+      "brand_names": [
+        "Various brands"
+      ],
+      "category": "Sleep Aid",
+      "indications": [
+        "Insomnia",
+        "Jet lag",
+        "Sleep disorders"
+      ],
+      "purpose": "Natural hormone that regulates sleep-wake cycle",
+      "precautions": [
+        "May cause drowsiness",
+        "Can affect blood sugar",
+        "Not regulated by FDA"
+      ],
+      "age_restrictions": {
+        "min_age_months": 36,
+        "pediatric_dosing": "0.5-3mg before bedtime",
+        "adult_dosing": "0.5-5mg 30 minutes before bedtime"
+      },
+      "gender_considerations": [
+        "Use caution in pregnancy",
+        "Limited data on breastfeeding"
+      ],
+      "common_side_effects": [
+        "Drowsiness",
+        "Headache",
+        "Dizziness"
+      ],
+      "serious_warnings": [
+        "May interact with blood thinners",
+        "Can affect hormone levels"
+      ]
+    },
+    "hydrocortisone": {
+      "generic_name": "Hydrocortisone",
+      "brand_names": [
+        "Cortaid",
+        "Cortizone-10"
+      ],
+      "category": "Topical Corticosteroid",
+      "indications": [
+        "Eczema",
+        "Rash",
+        "Itching",
+        "Dermatitis",
+        "Insect bites"
+      ],
+      "purpose": "Reduces inflammation and itching in the skin",
+      "precautions": [
+        "For external use only",
+        "Don't use on broken skin",
+        "Limit use to 7 days"
+      ],
+      "age_restrictions": {
+        "min_age_months": 24,
+        "pediatric_dosing": "Apply thin layer 2-4 times daily",
+        "adult_dosing": "Apply thin layer 2-4 times daily"
+      },
+      "gender_considerations": [
+        "Safe in pregnancy for limited use",
+        "Safe while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Skin irritation",
+        "Burning sensation"
+      ],
+      "serious_warnings": [
+        "Skin thinning with prolonged use",
+        "Systemic absorption possible"
+      ]
+    },
+    "calamine": {
+      "generic_name": "Calamine",
+      "brand_names": [
+        "Calamine lotion"
+      ],
+      "category": "Topical Anti-itch",
+      "indications": [
+        "Poison ivy",
+        "Insect bites",
+        "Chicken pox",
+        "Minor skin irritations"
+      ],
+      "purpose": "Dries weeping skin lesions and provides cooling relief",
+      "precautions": [
+        "For external use only",
+        "Shake well before use",
+        "Generally safe"
+      ],
+      "age_restrictions": {
+        "min_age_months": 6,
+        "pediatric_dosing": "Apply as needed",
+        "adult_dosing": "Apply as needed"
+      },
+      "gender_considerations": [
+        "Safe in pregnancy",
+        "Safe while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Skin dryness"
+      ],
+      "serious_warnings": [
+        "Very safe medication"
+      ]
+    },
+    "vitamin_d": {
+      "generic_name": "Vitamin D3 (Cholecalciferol)",
+      "brand_names": [
+        "Various brands"
+      ],
+      "category": "Vitamin",
+      "indications": [
+        "Vitamin D deficiency",
+        "Bone health",
+        "Immune support"
+      ],
+      "purpose": "Essential vitamin for bone health and immune function",
+      "precautions": [
+        "Can accumulate in body",
+        "Monitor levels with high doses",
+        "May interact with medications"
+      ],
+      "age_restrictions": {
+        "min_age_months": 0,
+        "pediatric_dosing": "400-600 IU daily",
+        "adult_dosing": "600-2000 IU daily"
+      },
+      "gender_considerations": [
+        "Safe in pregnancy",
+        "Safe while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Generally none at recommended doses"
+      ],
+      "serious_warnings": [
+        "Hypercalcemia with overdose",
+        "Kidney stones possible"
+      ]
+    },
+    "iron": {
+      "generic_name": "Iron (Ferrous Sulfate)",
+      "brand_names": [
+        "Feosol",
+        "Fer-In-Sol"
+      ],
+      "category": "Mineral Supplement",
+      "indications": [
+        "Iron deficiency",
+        "Anemia",
+        "Heavy menstrual periods"
+      ],
+      "purpose": "Essential mineral for red blood cell production",
+      "precautions": [
+        "Take on empty stomach",
+        "May cause stomach upset",
+        "Can be toxic in overdose"
+      ],
+      "age_restrictions": {
+        "min_age_months": 6,
+        "pediatric_dosing": "1-2mg/kg daily",
+        "adult_dosing": "65mg 1-3 times daily"
+      },
+      "gender_considerations": [
+        "Safe in pregnancy",
+        "Safe while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Constipation",
+        "Nausea",
+        "Dark stools"
+      ],
+      "serious_warnings": [
+        "Very toxic to children in overdose",
+        "Keep out of reach of children"
+      ]
+    },
+    "bacitracin": {
+      "generic_name": "Bacitracin",
+      "brand_names": [
+        "Neosporin",
+        "Polysporin"
+      ],
+      "category": "Topical Antibiotic",
+      "indications": [
+        "Minor cuts",
+        "Scrapes",
+        "Burns",
+        "Wound infection prevention"
+      ],
+      "purpose": "Prevents bacterial infection in minor wounds",
+      "precautions": [
+        "For external use only",
+        "Stop if allergic reaction occurs",
+        "Don't use on large areas"
+      ],
+      "age_restrictions": {
+        "min_age_months": 0,
+        "pediatric_dosing": "Apply 1-3 times daily",
+        "adult_dosing": "Apply 1-3 times daily"
+      },
+      "gender_considerations": [
+        "Safe in pregnancy",
+        "Safe while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Skin irritation",
+        "Allergic reaction"
+      ],
+      "serious_warnings": [
+        "Rare severe allergic reactions"
+      ]
+    },
+    "artificial_tears": {
+      "generic_name": "Artificial Tears",
+      "brand_names": [
+        "Refresh",
+        "Systane",
+        "Visine"
+      ],
+      "category": "Eye Lubricant",
+      "indications": [
+        "Dry eyes",
+        "Eye irritation",
+        "Computer eye strain"
+      ],
+      "purpose": "Lubricates and moisturizes the eyes",
+      "precautions": [
+        "For eye use only",
+        "Remove contacts before use",
+        "Don't touch tip to eye"
+      ],
+      "age_restrictions": {
+        "min_age_months": 0,
+        "pediatric_dosing": "1-2 drops as needed",
+        "adult_dosing": "1-2 drops as needed"
+      },
+      "gender_considerations": [
+        "Safe in pregnancy",
+        "Safe while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Temporary blurred vision"
+      ],
+      "serious_warnings": [
+        "Very safe medication"
+      ]
+    },
+    "mineral_oil": {
+      "generic_name": "Mineral Oil",
+      "brand_names": [
+        "Fleet",
+        "Kondremul"
+      ],
+      "category": "Laxative",
+      "indications": [
+        "Constipation",
+        "Dry skin"
+      ],
+      "purpose": "Softens stool and acts as skin moisturizer",
+      "precautions": [
+        "Don't take lying down",
+        "May interfere with vitamin absorption",
+        "For short-term use"
+      ],
+      "age_restrictions": {
+        "min_age_months": 6,
+        "pediatric_dosing": "5-15ml at bedtime",
+        "adult_dosing": "15-45ml at bedtime"
+      },
+      "gender_considerations": [
+        "Safe in pregnancy",
+        "Safe while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Anal leakage",
+        "Stomach cramps"
+      ],
+      "serious_warnings": [
+        "Aspiration risk if vomited"
+      ]
+    },
+    "docusate": {
+      "generic_name": "Docusate Sodium",
+      "brand_names": [
+        "Colace",
+        "Surfak"
+      ],
+      "category": "Stool Softener",
+      "indications": [
+        "Constipation",
+        "Hard stools",
+        "Hemorrhoids"
+      ],
+      "purpose": "Softens stool by increasing water and fat absorption",
+      "precautions": [
+        "Drink plenty of water",
+        "Generally safe",
+        "May take 1-3 days to work"
+      ],
+      "age_restrictions": {
+        "min_age_months": 6,
+        "pediatric_dosing": "10-40mg daily",
+        "adult_dosing": "100mg twice daily"
+      },
+      "gender_considerations": [
+        "Safe in pregnancy",
+        "Safe while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Stomach cramps",
+        "Diarrhea"
+      ],
+      "serious_warnings": [
+        "Generally very safe"
+      ]
+    },
+    "polyethylene_glycol": {
+      "generic_name": "Polyethylene Glycol 3350",
+      "brand_names": [
+        "MiraLAX",
+        "GlycoLax"
+      ],
+      "category": "Osmotic Laxative",
+      "indications": [
+        "Constipation",
+        "Irregular bowel movements"
+      ],
+      "purpose": "Draws water into intestines to soften stool",
+      "precautions": [
+        "Drink plenty of fluids",
+        "Generally safe for daily use",
+        "May take 1-3 days to work"
+      ],
+      "age_restrictions": {
+        "min_age_months": 6,
+        "pediatric_dosing": "0.5-1g/kg daily",
+        "adult_dosing": "17g once daily"
+      },
+      "gender_considerations": [
+        "Safe in pregnancy",
+        "Safe while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Bloating",
+        "Gas",
+        "Nausea"
+      ],
+      "serious_warnings": [
+        "Electrolyte imbalance with overuse"
+      ]
+    },
+    "senna": {
+      "generic_name": "Senna",
+      "brand_names": [
+        "Senokot",
+        "Ex-Lax"
+      ],
+      "category": "Stimulant Laxative",
+      "indications": [
+        "Constipation",
+        "Bowel prep"
+      ],
+      "purpose": "Stimulates intestinal muscles to promote bowel movement",
+      "precautions": [
+        "For short-term use only",
+        "May cause cramping",
+        "Can be habit-forming"
+      ],
+      "age_restrictions": {
+        "min_age_months": 24,
+        "pediatric_dosing": "Weight-based dosing",
+        "adult_dosing": "15mg at bedtime, max 30mg"
+      },
+      "gender_considerations": [
+        "Use caution in pregnancy",
+        "Safe while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Cramping",
+        "Diarrhea",
+        "Nausea"
+      ],
+      "serious_warnings": [
+        "Dependency with long-term use",
+        "Electrolyte imbalance"
+      ]
+    },
+    "calcium_carbonate": {
+      "generic_name": "Calcium Carbonate",
+      "brand_names": [
+        "Tums",
+        "Rolaids",
+        "Caltrate"
+      ],
+      "category": "Antacid/Calcium Supplement",
+      "indications": [
+        "Heartburn",
+        "Acid indigestion",
+        "Calcium deficiency"
+      ],
+      "purpose": "Neutralizes stomach acid and provides calcium",
+      "precautions": [
+        "May interact with other medications",
+        "Don't exceed recommended dose",
+        "May cause constipation"
+      ],
+      "age_restrictions": {
+        "min_age_months": 24,
+        "pediatric_dosing": "Weight-based dosing",
+        "adult_dosing": "2-4 tablets as needed for heartburn"
+      },
+      "gender_considerations": [
+        "Safe in pregnancy",
+        "Safe while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Constipation",
+        "Gas"
+      ],
+      "serious_warnings": [
+        "Kidney stones with excessive use",
+        "Hypercalcemia"
+      ]
+    },
+    "magnesium_hydroxide": {
+      "generic_name": "Magnesium Hydroxide",
+      "brand_names": [
+        "Milk of Magnesia",
+        "Phillips"
+      ],
+      "category": "Antacid/Laxative",
+      "indications": [
+        "Heartburn",
+        "Constipation",
+        "Upset stomach"
+      ],
+      "purpose": "Neutralizes acid and draws water into intestines",
+      "precautions": [
+        "May cause diarrhea",
+        "Adjust dose with kidney disease",
+        "May interact with medications"
+      ],
+      "age_restrictions": {
+        "min_age_months": 24,
+        "pediatric_dosing": "Weight-based dosing",
+        "adult_dosing": "30-60ml as needed"
+      },
+      "gender_considerations": [
+        "Safe in pregnancy",
+        "Safe while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Diarrhea",
+        "Stomach cramps"
+      ],
+      "serious_warnings": [
+        "Magnesium toxicity with kidney disease"
+      ]
+    },
+    "zinc_oxide": {
+      "generic_name": "Zinc Oxide",
+      "brand_names": [
+        "Desitin",
+        "Balmex"
+      ],
+      "category": "Topical Protectant",
+      "indications": [
+        "Diaper rash",
+        "Minor skin irritations",
+        "Sunscreen"
+      ],
+      "purpose": "Creates barrier to protect and heal skin",
+      "precautions": [
+        "For external use only",
+        "Generally very safe"
+      ],
+      "age_restrictions": {
+        "min_age_months": 0,
+        "pediatric_dosing": "Apply as needed",
+        "adult_dosing": "Apply as needed"
+      },
+      "gender_considerations": [
+        "Safe in pregnancy",
+        "Safe while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Generally none"
+      ],
+      "serious_warnings": [
+        "Very safe medication"
+      ]
+    },
+    "benzocaine": {
+      "generic_name": "Benzocaine",
+      "brand_names": [
+        "Orajel",
+        "Anbesol"
+      ],
+      "category": "Topical Anesthetic",
+      "indications": [
+        "Toothache",
+        "Mouth sores",
+        "Teething pain"
+      ],
+      "purpose": "Numbs pain in mouth and gums",
+      "precautions": [
+        "For oral use only",
+        "Don't exceed recommended dose",
+        "Not for infants under 2"
+      ],
+      "age_restrictions": {
+        "min_age_months": 24,
+        "pediatric_dosing": "Small amount as directed",
+        "adult_dosing": "Apply to affected area up to 4 times daily"
+      },
+      "gender_considerations": [
+        "Safe in pregnancy",
+        "Safe while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Temporary numbness"
+      ],
+      "serious_warnings": [
+        "Methemoglobinemia in infants",
+        "Allergic reactions possible"
+      ]
+    },
+    "witch_hazel": {
+      "generic_name": "Witch Hazel",
+      "brand_names": [
+        "Tucks",
+        "Preparation H"
+      ],
+      "category": "Astringent",
+      "indications": [
+        "Hemorrhoids",
+        "Minor skin irritations",
+        "Insect bites"
+      ],
+      "purpose": "Reduces inflammation and provides cooling relief",
+      "precautions": [
+        "For external use only",
+        "Generally safe"
+      ],
+      "age_restrictions": {
+        "min_age_months": 12,
+        "pediatric_dosing": "Apply as needed",
+        "adult_dosing": "Apply up to 6 times daily"
+      },
+      "gender_considerations": [
+        "Safe in pregnancy",
+        "Safe while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Minor skin irritation"
+      ],
+      "serious_warnings": [
+        "Very safe medication"
+      ]
+    },
+    "camphor_menthol": {
+      "generic_name": "Camphor/Menthol",
+      "brand_names": [
+        "Vicks VapoRub",
+        "IcyHot"
+      ],
+      "category": "Topical Analgesic",
+      "indications": [
+        "Muscle aches",
+        "Chest congestion",
+        "Minor pain"
+      ],
+      "purpose": "Provides cooling/warming sensation for pain relief",
+      "precautions": [
+        "For external use only",
+        "Not on broken skin",
+        "Not for children under 2"
+      ],
+      "age_restrictions": {
+        "min_age_months": 24,
+        "pediatric_dosing": "Apply thin layer as directed",
+        "adult_dosing": "Apply to affected area 3-4 times daily"
+      },
+      "gender_considerations": [
+        "Safe in pregnancy for limited use",
+        "Safe while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Skin irritation",
+        "Burning sensation"
+      ],
+      "serious_warnings": [
+        "Toxic if ingested",
+        "Can cause burns on sensitive skin"
+      ]
+    },
+    "activated_charcoal": {
+      "generic_name": "Activated Charcoal",
+      "brand_names": [
+        "CharcoAid",
+        "Actidose"
+      ],
+      "category": "Antidote/Adsorbent",
+      "indications": [
+        "Gas",
+        "Bloating",
+        "Poison ingestion (under medical supervision)"
+      ],
+      "purpose": "Adsorbs gases and toxins in digestive tract",
+      "precautions": [
+        "May interfere with medications",
+        "Drink plenty of water",
+        "Can cause black stool"
+      ],
+      "age_restrictions": {
+        "min_age_months": 12,
+        "pediatric_dosing": "Medical supervision required",
+        "adult_dosing": "520-975mg after meals for gas"
+      },
+      "gender_considerations": [
+        "Safe in pregnancy",
+        "Safe while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Black stool",
+        "Constipation"
+      ],
+      "serious_warnings": [
+        "Can interfere with medication absorption"
+      ]
+    },
+    "electrolyte_solution": {
+      "generic_name": "Oral Rehydration Solution",
+      "brand_names": [
+        "Pedialyte",
+        "Gatorade"
+      ],
+      "category": "Electrolyte Replacement",
+      "indications": [
+        "Dehydration",
+        "Diarrhea",
+        "Vomiting",
+        "Exercise recovery"
+      ],
+      "purpose": "Replaces fluids and electrolytes",
+      "precautions": [
+        "Generally safe",
+        "Check sodium content if on low-sodium diet"
+      ],
+      "age_restrictions": {
+        "min_age_months": 3,
+        "pediatric_dosing": "As directed for rehydration",
+        "adult_dosing": "As needed for rehydration"
+      },
+      "gender_considerations": [
+        "Safe in pregnancy",
+        "Safe while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Generally none"
+      ],
+      "serious_warnings": [
+        "Very safe when used appropriately"
+      ]
+    },
+    "saline_nasal_spray": {
+      "generic_name": "Sodium Chloride Nasal Spray",
+      "brand_names": [
+        "Ocean",
+        "Ayr",
+        "Simply Saline"
+      ],
+      "category": "Nasal Moisturizer",
+      "indications": [
+        "Nasal dryness",
+        "Congestion",
+        "Sinusitis"
+      ],
+      "purpose": "Moistens nasal passages and helps clear mucus",
+      "precautions": [
+        "Generally very safe",
+        "Don't share between people"
+      ],
+      "age_restrictions": {
+        "min_age_months": 0,
+        "pediatric_dosing": "2-3 sprays per nostril as needed",
+        "adult_dosing": "2-3 sprays per nostril as needed"
+      },
+      "gender_considerations": [
+        "Safe in pregnancy",
+        "Safe while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Generally none"
+      ],
+      "serious_warnings": [
+        "Very safe medication"
+      ]
+    },
+    "glycerin_suppositories": {
+      "generic_name": "Glycerin",
+      "brand_names": [
+        "Fleet",
+        "Pedia-Lax"
+      ],
+      "category": "Rectal Laxative",
+      "indications": [
+        "Constipation",
+        "Fecal impaction"
+      ],
+      "purpose": "Stimulates bowel movement by drawing water into rectum",
+      "precautions": [
+        "For rectal use only",
+        "Works within 15-60 minutes"
+      ],
+      "age_restrictions": {
+        "min_age_months": 0,
+        "pediatric_dosing": "Infant/child suppositories available",
+        "adult_dosing": "One suppository as needed"
+      },
+      "gender_considerations": [
+        "Safe in pregnancy",
+        "Safe while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Rectal irritation",
+        "Urgency"
+      ],
+      "serious_warnings": [
+        "Generally safe for occasional use"
+      ]
+    },
+    "multivitamin": {
+      "generic_name": "Multivitamin",
+      "brand_names": [
+        "Centrum",
+        "One A Day",
+        "Flintstone's"
+      ],
+      "category": "Vitamin Supplement",
+      "indications": [
+        "Nutritional support",
+        "Vitamin deficiency prevention"
+      ],
+      "purpose": "Provides essential vitamins and minerals",
+      "precautions": [
+        "Don't exceed recommended dose",
+        "May interact with medications"
+      ],
+      "age_restrictions": {
+        "min_age_months": 24,
+        "pediatric_dosing": "Age-appropriate children's vitamins",
+        "adult_dosing": "One tablet daily with food"
+      },
+      "gender_considerations": [
+        "Safe in pregnancy (prenatal formulas)",
+        "Safe while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Nausea if taken on empty stomach",
+        "Constipation"
+      ],
+      "serious_warnings": [
+        "Iron toxicity possible in overdose"
+      ]
+    },
+    "probiotics": {
+      "generic_name": "Probiotics",
+      "brand_names": [
+        "Culturelle",
+        "Align",
+        "Florastor"
+      ],
+      "category": "Digestive Supplement",
+      "indications": [
+        "Digestive health",
+        "Antibiotic-associated diarrhea",
+        "IBS"
+      ],
+      "purpose": "Provides beneficial bacteria for gut health",
+      "precautions": [
+        "Generally safe",
+        "May cause gas initially",
+        "Keep refrigerated if required"
+      ],
+      "age_restrictions": {
+        "min_age_months": 3,
+        "pediatric_dosing": "Age-appropriate formulations",
+        "adult_dosing": "As directed on package"
+      },
+      "gender_considerations": [
+        "Safe in pregnancy",
+        "Safe while breastfeeding"
+      ],
+      "common_side_effects": [
+        "Mild gas or bloating initially"
+      ],
+      "serious_warnings": [
+        "Risk in severely immunocompromised patients"
+      ]
+    }
+  },
+  "symptoms": {
+    "headache": {
+      "primary_recommendations": [
+        "acetaminophen",
+        "ibuprofen",
+        "naproxen"
+      ],
+      "description": "For mild to moderate headaches",
+      "considerations": "Consider underlying cause if persistent. Seek medical attention for severe, sudden, or recurring headaches."
+    },
+    "back_pain": {
+      "primary_recommendations": [
+        "ibuprofen",
+        "naproxen",
+        "acetaminophen"
+      ],
+      "description": "For acute back pain relief",
+      "considerations": "NSAIDs preferred for inflammation. Seek medical attention for severe, chronic, or radiating pain."
+    },
+    "muscle_pain": {
+      "primary_recommendations": [
+        "ibuprofen",
+        "naproxen",
+        "acetaminophen"
+      ],
+      "description": "For muscle aches and pain",
+      "considerations": "Anti-inflammatory medications preferred for muscle strain and inflammation."
+    },
+    "joint_pain": {
+      "primary_recommendations": [
+        "ibuprofen",
+        "naproxen"
+      ],
+      "description": "For arthritis and joint pain",
+      "considerations": "NSAIDs help with both pain and inflammation in joints."
+    },
+    "toothache": {
+      "primary_recommendations": [
+        "ibuprofen",
+        "acetaminophen"
+      ],
+      "description": "For temporary tooth pain relief",
+      "considerations": "See dentist promptly. Ibuprofen preferred for dental pain due to anti-inflammatory effects."
+    },
+    "menstrual_cramps": {
+      "primary_recommendations": [
+        "ibuprofen",
+        "naproxen"
+      ],
+      "description": "For menstrual pain relief",
+      "considerations": "NSAIDs are most effective for menstrual cramps due to anti-inflammatory properties."
+    },
+    "fever": {
+      "primary_recommendations": [
+        "acetaminophen",
+        "ibuprofen"
+      ],
+      "description": "To reduce elevated body temperature",
+      "considerations": "Seek medical attention if fever exceeds 103\u00b0F (39.4\u00b0C), persists more than 3 days, or occurs with severe symptoms."
+    },
+    "runny_nose": {
+      "primary_recommendations": [
+        "loratadine",
+        "cetirizine",
+        "fexofenadine"
+      ],
+      "description": "For allergy-related nasal symptoms",
+      "considerations": "Non-sedating antihistamines preferred during daytime activities."
+    },
+    "sneezing": {
+      "primary_recommendations": [
+        "loratadine",
+        "cetirizine",
+        "fexofenadine"
+      ],
+      "description": "For allergy-related sneezing",
+      "considerations": "Consider environmental allergen control along with medication."
+    },
+    "itchy_eyes": {
+      "primary_recommendations": [
+        "loratadine",
+        "cetirizine",
+        "fexofenadine"
+      ],
+      "description": "For allergy-related eye symptoms",
+      "considerations": "Avoid rubbing eyes. Consider eye drops for additional relief."
+    },
+    "hives": {
+      "primary_recommendations": [
+        "diphenhydramine",
+        "cetirizine",
+        "loratadine"
+      ],
+      "description": "For allergic skin reactions",
+      "considerations": "Seek emergency care for severe reactions, difficulty breathing, or swelling of face/throat."
+    },
+    "allergic_reaction": {
+      "primary_recommendations": [
+        "diphenhydramine",
+        "cetirizine"
+      ],
+      "description": "For mild allergic reactions",
+      "considerations": "Use diphenhydramine for acute reactions. Seek emergency care for severe symptoms."
+    },
+    "seasonal_allergies": {
+      "primary_recommendations": [
+        "loratadine",
+        "cetirizine",
+        "fexofenadine"
+      ],
+      "description": "For hay fever and seasonal allergy symptoms",
+      "considerations": "Start treatment before allergy season for best results."
+    },
+    "dry_cough": {
+      "primary_recommendations": [
+        "dextromethorphan"
+      ],
+      "description": "For non-productive cough",
+      "considerations": "Do not suppress productive cough with mucus. See doctor if cough persists over 2 weeks."
+    },
+    "productive_cough": {
+      "primary_recommendations": [
+        "guaifenesin"
+      ],
+      "description": "For cough with mucus",
+      "considerations": "Drink plenty of fluids. Do not suppress productive coughs."
+    },
+    "chest_congestion": {
+      "primary_recommendations": [
+        "guaifenesin"
+      ],
+      "description": "For mucus buildup in chest",
+      "considerations": "Stay hydrated to help thin mucus."
+    },
+    "nasal_congestion": {
+      "primary_recommendations": [
+        "pseudoephedrine"
+      ],
+      "description": "For stuffy nose",
+      "considerations": "Use caution with high blood pressure. Limit use to 3-5 days to avoid rebound congestion."
+    },
+    "cold_symptoms": {
+      "primary_recommendations": [
+        "acetaminophen",
+        "pseudoephedrine",
+        "dextromethorphan"
+      ],
+      "description": "For general cold symptoms",
+      "considerations": "Combination products available. Rest and fluids are important."
+    },
+    "heartburn": {
+      "primary_recommendations": [
+        "omeprazole",
+        "famotidine"
+      ],
+      "description": "For acid reflux and heartburn",
+      "considerations": "Avoid trigger foods. See doctor if symptoms persist or worsen."
+    },
+    "acid_reflux": {
+      "primary_recommendations": [
+        "omeprazole",
+        "famotidine"
+      ],
+      "description": "For stomach acid backing up into esophagus",
+      "considerations": "Lifestyle changes important. Elevate head while sleeping."
+    },
+    "diarrhea": {
+      "primary_recommendations": [
+        "loperamide",
+        "bismuth_subsalicylate"
+      ],
+      "description": "For loose, watery stools",
+      "considerations": "Stay hydrated. Don't use if fever present or blood in stool. See doctor if persists."
+    },
+    "upset_stomach": {
+      "primary_recommendations": [
+        "bismuth_subsalicylate"
+      ],
+      "description": "For general stomach discomfort",
+      "considerations": "Often resolves on its own. Avoid trigger foods."
+    },
+    "nausea": {
+      "primary_recommendations": [
+        "bismuth_subsalicylate"
+      ],
+      "description": "For feeling sick to stomach",
+      "considerations": "Try small, frequent meals. See doctor if persistent vomiting."
+    },
+    "gas_bloating": {
+      "primary_recommendations": [
+        "simethicone"
+      ],
+      "description": "For gas and bloating",
+      "considerations": "Consider dietary changes to reduce gas production."
+    },
+    "insomnia": {
+      "primary_recommendations": [
+        "diphenhydramine",
+        "melatonin"
+      ],
+      "description": "For occasional sleeplessness",
+      "considerations": "Not for long-term use. Address underlying causes. Practice good sleep hygiene."
+    },
+    "jet_lag": {
+      "primary_recommendations": [
+        "melatonin"
+      ],
+      "description": "For sleep disruption from travel",
+      "considerations": "Take 30 minutes before desired bedtime in new time zone."
+    },
+    "rash": {
+      "primary_recommendations": [
+        "hydrocortisone",
+        "calamine"
+      ],
+      "description": "For skin irritation and inflammation",
+      "considerations": "See doctor if rash spreads, becomes infected, or doesn't improve."
+    },
+    "eczema": {
+      "primary_recommendations": [
+        "hydrocortisone"
+      ],
+      "description": "For eczema flare-ups",
+      "considerations": "Use gentle skincare products. Moisturize regularly."
+    },
+    "itching": {
+      "primary_recommendations": [
+        "diphenhydramine",
+        "hydrocortisone",
+        "calamine"
+      ],
+      "description": "For general itching",
+      "considerations": "Avoid scratching. Cool compresses may help."
+    },
+    "insect_bites": {
+      "primary_recommendations": [
+        "hydrocortisone",
+        "calamine",
+        "diphenhydramine"
+      ],
+      "description": "For bug bite reactions",
+      "considerations": "Clean area first. Watch for signs of infection or severe reaction."
+    },
+    "poison_ivy": {
+      "primary_recommendations": [
+        "calamine",
+        "hydrocortisone"
+      ],
+      "description": "For poison ivy/oak reactions",
+      "considerations": "Wash exposed clothing and tools. Cool compresses help."
+    },
+    "fatigue": {
+      "primary_recommendations": [
+        "iron",
+        "vitamin_d"
+      ],
+      "description": "For tiredness that may be due to deficiencies",
+      "considerations": "See doctor to rule out underlying conditions. Blood tests may be needed."
+    },
+    "weak_bones": {
+      "primary_recommendations": [
+        "vitamin_d"
+      ],
+      "description": "For bone health support",
+      "considerations": "Combine with calcium and weight-bearing exercise."
+    },
+    "anemia_symptoms": {
+      "primary_recommendations": [
+        "iron"
+      ],
+      "description": "For iron deficiency anemia",
+      "considerations": "Confirm with blood test before starting iron. Take with vitamin C for better absorption."
+    },
+    "neck_pain": {
+      "primary_recommendations": [
+        "ibuprofen",
+        "acetaminophen",
+        "naproxen"
+      ],
+      "description": "For neck stiffness and pain",
+      "considerations": "Apply ice or heat. See doctor if pain radiates down arms or follows injury."
+    },
+    "shoulder_pain": {
+      "primary_recommendations": [
+        "ibuprofen",
+        "naproxen"
+      ],
+      "description": "For shoulder aches and stiffness",
+      "considerations": "Rest the shoulder. See doctor if pain is severe or limits movement significantly."
+    },
+    "knee_pain": {
+      "primary_recommendations": [
+        "ibuprofen",
+        "naproxen"
+      ],
+      "description": "For knee joint pain",
+      "considerations": "Rest and ice for acute injuries. See doctor if swelling, instability, or severe pain."
+    },
+    "arthritis_pain": {
+      "primary_recommendations": [
+        "ibuprofen",
+        "naproxen"
+      ],
+      "description": "For joint pain from arthritis",
+      "considerations": "Regular exercise and weight management important. Consult doctor for chronic management."
+    },
+    "constipation": {
+      "primary_recommendations": [
+        "polyethylene_glycol",
+        "docusate",
+        "senna"
+      ],
+      "description": "For difficulty passing stool",
+      "considerations": "Increase fiber and fluids. See doctor if no bowel movement for several days."
+    },
+    "indigestion": {
+      "primary_recommendations": [
+        "calcium_carbonate",
+        "famotidine"
+      ],
+      "description": "For stomach discomfort after eating",
+      "considerations": "Eat smaller meals. Avoid trigger foods. See doctor if frequent or severe."
+    },
+    "stomach_cramps": {
+      "primary_recommendations": [
+        "bismuth_subsalicylate",
+        "simethicone"
+      ],
+      "description": "For abdominal cramping",
+      "considerations": "May be due to gas, stress, or food. See doctor if severe or persistent."
+    },
+    "food_poisoning": {
+      "primary_recommendations": [
+        "electrolyte_solution",
+        "bismuth_subsalicylate"
+      ],
+      "description": "For symptoms of foodborne illness",
+      "considerations": "Stay hydrated. See doctor if severe symptoms, fever, or signs of dehydration."
+    },
+    "hay_fever": {
+      "primary_recommendations": [
+        "loratadine",
+        "cetirizine",
+        "fexofenadine"
+      ],
+      "description": "For seasonal pollen allergies",
+      "considerations": "Start treatment before allergy season. Monitor pollen counts."
+    },
+    "pet_allergies": {
+      "primary_recommendations": [
+        "cetirizine",
+        "loratadine"
+      ],
+      "description": "For reactions to pet dander",
+      "considerations": "Minimize exposure to allergens. Regular cleaning helps."
+    },
+    "dust_allergies": {
+      "primary_recommendations": [
+        "cetirizine",
+        "loratadine"
+      ],
+      "description": "For dust mite allergies",
+      "considerations": "Use allergen-proof bedding. Regular vacuuming important."
+    },
+    "sinus_pressure": {
+      "primary_recommendations": [
+        "pseudoephedrine",
+        "saline_nasal_spray"
+      ],
+      "description": "For sinus congestion and pressure",
+      "considerations": "Steam inhalation may help. See doctor if fever or severe pain."
+    },
+    "post_nasal_drip": {
+      "primary_recommendations": [
+        "loratadine",
+        "saline_nasal_spray"
+      ],
+      "description": "For mucus draining down throat",
+      "considerations": "Stay hydrated. Elevate head while sleeping."
+    },
+    "dry_skin": {
+      "primary_recommendations": [
+        "zinc_oxide",
+        "mineral_oil"
+      ],
+      "description": "For skin dryness and flaking",
+      "considerations": "Use gentle cleansers. Apply moisturizer while skin is damp."
+    },
+    "diaper_rash": {
+      "primary_recommendations": [
+        "zinc_oxide"
+      ],
+      "description": "For infant diaper rash",
+      "considerations": "Change diapers frequently. Let area air dry when possible."
+    },
+    "minor_cuts": {
+      "primary_recommendations": [
+        "bacitracin"
+      ],
+      "description": "For small wounds and scrapes",
+      "considerations": "Clean wound first. Watch for signs of infection."
+    },
+    "burns_minor": {
+      "primary_recommendations": [
+        "bacitracin",
+        "zinc_oxide"
+      ],
+      "description": "For minor burns",
+      "considerations": "Cool with water first. See doctor for burns larger than palm or on face/hands."
+    },
+    "sunburn": {
+      "primary_recommendations": [
+        "hydrocortisone",
+        "zinc_oxide"
+      ],
+      "description": "For sun-damaged skin",
+      "considerations": "Stay hydrated. Cool compresses help. Avoid further sun exposure."
+    },
+    "dry_eyes": {
+      "primary_recommendations": [
+        "artificial_tears"
+      ],
+      "description": "For eye dryness and irritation",
+      "considerations": "Take breaks from screens. Use humidifier. See eye doctor if persistent."
+    },
+    "eye_strain": {
+      "primary_recommendations": [
+        "artificial_tears"
+      ],
+      "description": "For tired, strained eyes",
+      "considerations": "Follow 20-20-20 rule (every 20 min, look 20 feet away for 20 seconds)."
+    },
+    "mouth_sores": {
+      "primary_recommendations": [
+        "benzocaine"
+      ],
+      "description": "For canker sores and mouth pain",
+      "considerations": "Avoid spicy foods. See doctor if sores don't heal or are frequent."
+    },
+    "teething_pain": {
+      "primary_recommendations": [
+        "acetaminophen",
+        "ibuprofen"
+      ],
+      "description": "For infant teething discomfort",
+      "considerations": "Cold teething rings may help. Avoid numbing gels in infants under 2."
+    },
+    "motion_sickness": {
+      "primary_recommendations": [
+        "diphenhydramine"
+      ],
+      "description": "For nausea from travel",
+      "considerations": "Take before travel. Look at horizon. Fresh air helps."
+    },
+    "hangover": {
+      "primary_recommendations": [
+        "acetaminophen",
+        "electrolyte_solution"
+      ],
+      "description": "For alcohol-related symptoms",
+      "considerations": "Avoid aspirin/ibuprofen (may increase stomach irritation). Stay hydrated."
+    },
+    "dehydration": {
+      "primary_recommendations": [
+        "electrolyte_solution"
+      ],
+      "description": "For fluid and electrolyte loss",
+      "considerations": "Sip small amounts frequently. See doctor if severe or can't keep fluids down."
+    },
+    "exercise_soreness": {
+      "primary_recommendations": [
+        "ibuprofen",
+        "naproxen"
+      ],
+      "description": "For muscle soreness after exercise",
+      "considerations": "Gentle stretching helps. Ice for acute injuries, heat for soreness."
+    },
+    "stress_headache": {
+      "primary_recommendations": [
+        "acetaminophen",
+        "ibuprofen"
+      ],
+      "description": "For tension headaches from stress",
+      "considerations": "Practice stress management. Regular sleep schedule important."
+    },
+    "caffeine_withdrawal": {
+      "primary_recommendations": [
+        "acetaminophen",
+        "ibuprofen"
+      ],
+      "description": "For headaches from stopping caffeine",
+      "considerations": "Gradual caffeine reduction better than stopping suddenly."
+    },
+    "period_symptoms": {
+      "primary_recommendations": [
+        "ibuprofen",
+        "naproxen"
+      ],
+      "description": "For menstrual-related discomfort",
+      "considerations": "Heat application helps. Regular exercise may reduce symptoms."
+    },
+    "growing_pains": {
+      "primary_recommendations": [
+        "acetaminophen",
+        "ibuprofen"
+      ],
+      "description": "For childhood leg pains",
+      "considerations": "Massage and stretching help. Usually occurs in evening/night."
+    },
+    "wisdom_tooth_pain": {
+      "primary_recommendations": [
+        "ibuprofen",
+        "acetaminophen"
+      ],
+      "description": "For wisdom tooth eruption pain",
+      "considerations": "See dentist for evaluation. Warm salt water rinses may help."
+    },
+    "hemorrhoids": {
+      "primary_recommendations": [
+        "witch_hazel"
+      ],
+      "description": "For hemorrhoid discomfort",
+      "considerations": "Increase fiber intake. Avoid straining. See doctor if bleeding."
+    }
+  }
+}

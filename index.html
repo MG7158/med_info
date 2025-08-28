@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediCare Pro - Comprehensive Medicine Information System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header Section -->
+        <header class="app-header">
+            <div class="container">
+                <div class="header-content">
+                    <h1 class="app-title">MediCare Pro</h1>
+                    <p class="app-tagline">Comprehensive Medicine Information System</p>
+                    <div class="quick-search">
+                        <input type="text" id="header-search" class="quick-search-input" placeholder="Quick search medicines or symptoms...">
+                        <div class="quick-search-results" id="quick-search-results"></div>
+                    </div>
+                    <div class="disclaimer-banner">
+                        <strong>⚠️ IMPORTANT:</strong> This application provides general information only and is not a substitute for professional medical advice. Always consult healthcare professionals.
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Navigation Tabs -->
+        <nav class="tab-navigation">
+            <div class="container">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-tab="dashboard">Dashboard</button>
+                    <button class="tab-btn" data-tab="profile">Profile</button>
+                    <button class="tab-btn" data-tab="medicine-search">Medicine Search</button>
+                    <button class="tab-btn" data-tab="symptom-checker">Symptom Checker</button>
+                    <button class="tab-btn" data-tab="categories">Categories</button>
+                    <button class="tab-btn" data-tab="safety">Safety & Emergency</button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="container">
+
+                <!-- Dashboard Tab -->
+                <div class="tab-content active" id="dashboard-tab">
+                    <div class="dashboard-grid">
+                        <div class="dashboard-section welcome-section">
+                            <div class="card">
+                                <div class="card__body">
+                                    <h2>Welcome to MediCare Pro</h2>
+                                    <p>Your comprehensive guide to over-the-counter medications and symptoms</p>
+                                    <div class="stats-grid">
+                                        <div class="stat-item">
+                                            <div class="stat-number">39</div>
+                                            <div class="stat-label">Medicines</div>
+                                        </div>
+                                        <div class="stat-item">
+                                            <div class="stat-number">66</div>
+                                            <div class="stat-label">Symptoms</div>
+                                        </div>
+                                        <div class="stat-item">
+                                            <div class="stat-number">12</div>
+                                            <div class="stat-label">Categories</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="dashboard-section quick-actions">
+                            <div class="card">
+                                <div class="card__header">
+                                    <h3>Quick Actions</h3>
+                                </div>
+                                <div class="card__body">
+                                    <div class="action-buttons">
+                                        <button class="action-btn" onclick="app.switchTab('symptom-checker')">
+                                            <span class="action-icon">🔍</span>
+                                            Check Symptoms
+                                        </button>
+                                        <button class="action-btn" onclick="app.switchTab('medicine-search')">
+                                            <span class="action-icon">💊</span>
+                                            Search Medicine
+                                        </button>
+                                        <button class="action-btn" onclick="app.switchTab('categories')">
+                                            <span class="action-icon">📂</span>
+                                            Browse Categories
+                                        </button>
+                                        <button class="action-btn" onclick="app.switchTab('safety')">
+                                            <span class="action-icon">🚨</span>
+                                            Emergency Info
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="dashboard-section recent-section">
+                            <div class="card">
+                                <div class="card__header">
+                                    <h3>Recently Viewed</h3>
+                                </div>
+                                <div class="card__body">
+                                    <div id="recent-items">
+                                        <p class="no-recent">No recent items yet. Start searching to see your history here.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="dashboard-section profile-status">
+                            <div class="card">
+                                <div class="card__header">
+                                    <h3>Profile Status</h3>
+                                </div>
+                                <div class="card__body">
+                                    <div id="profile-status">
+                                        <p class="profile-incomplete">⚠️ Profile not setup. <a href="#" onclick="app.switchTab('profile')">Complete your profile</a> for personalized recommendations.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- User Profile Setup Tab -->
+                <div class="tab-content" id="profile-tab">
+                    <div class="card">
+                        <div class="card__header">
+                            <h2>User Profile Setup</h2>
+                            <p>Provide information for personalized medicine recommendations and safety alerts.</p>
+                        </div>
+                        <div class="card__body">
+                            <form id="profile-form" class="profile-form">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label class="form-label" for="username">Username *</label>
+                                        <input type="text" id="username" name="username" class="form-control" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label class="form-label" for="gender">Gender *</label>
+                                        <select id="gender" name="gender" class="form-control" required>
+                                            <option value="">Select Gender</option>
+                                            <option value="male">Male</option>
+                                            <option value="female">Female</option>
+                                            <option value="other">Other</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label class="form-label" for="birthdate">Date of Birth *</label>
+                                        <input type="date" id="birthdate" name="birthdate" class="form-control" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label class="form-label">Calculated Age</label>
+                                        <div id="calculated-age" class="age-display">Please enter your date of birth</div>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label class="form-label">Additional Health Information (Optional)</label>
+                                    <div class="checkbox-group">
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" id="pregnant" name="conditions" value="pregnant">
+                                            Currently pregnant
+                                        </label>
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" id="breastfeeding" name="conditions" value="breastfeeding">
+                                            Currently breastfeeding
+                                        </label>
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" id="heart-condition" name="conditions" value="heart-condition">
+                                            Heart condition
+                                        </label>
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" id="kidney-disease" name="conditions" value="kidney-disease">
+                                            Kidney disease
+                                        </label>
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" id="liver-disease" name="conditions" value="liver-disease">
+                                            Liver disease
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="btn btn--primary btn--lg">Save Profile</button>
+                            </form>
+
+                            <div class="current-profile hidden" id="current-profile">
+                                <h3>Current Profile</h3>
+                                <div class="profile-info">
+                                    <div class="profile-item">
+                                        <span class="profile-label">Username:</span>
+                                        <span id="profile-username"></span>
+                                    </div>
+                                    <div class="profile-item">
+                                        <span class="profile-label">Gender:</span>
+                                        <span id="profile-gender"></span>
+                                    </div>
+                                    <div class="profile-item">
+                                        <span class="profile-label">Age:</span>
+                                        <span id="profile-age"></span>
+                                    </div>
+                                    <div class="profile-item">
+                                        <span class="profile-label">Date of Birth:</span>
+                                        <span id="profile-birthdate"></span>
+                                    </div>
+                                    <div class="profile-item">
+                                        <span class="profile-label">Health Conditions:</span>
+                                        <span id="profile-conditions">None specified</span>
+                                    </div>
+                                </div>
+                                <button class="btn btn--secondary mt-8" onclick="app.editProfile()">Edit Profile</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Medicine Search Tab -->
+                <div class="tab-content" id="medicine-search-tab">
+                    <div class="search-container">
+                        <div class="card">
+                            <div class="card__header">
+                                <h2>Advanced Medicine Search</h2>
+                                <p>Search from our database of 39 comprehensive medicines with detailed information.</p>
+                            </div>
+                            <div class="card__body">
+                                <div class="search-section">
+                                    <div class="search-controls">
+                                        <div class="form-group">
+                                            <label class="form-label" for="medicine-search">Search Medicine</label>
+                                            <input type="text" id="medicine-search" class="form-control search-input" placeholder="Enter medicine name, brand, or generic name...">
+                                            <div class="search-suggestions" id="medicine-suggestions"></div>
+                                        </div>
+                                        <div class="search-filters">
+                                            <select id="category-filter" class="form-control">
+                                                <option value="">All Categories</option>
+                                                <option value="Analgesic/Antipyretic">Pain Relief</option>
+                                                <option value="NSAID">Anti-inflammatory</option>
+                                                <option value="Antihistamine">Allergy Relief</option>
+                                                <option value="Cough Suppressant">Cough Medicine</option>
+                                                <option value="Expectorant">Congestion Relief</option>
+                                                <option value="Decongestant">Nasal Decongestant</option>
+                                                <option value="Proton Pump Inhibitor">Heartburn Relief</option>
+                                                <option value="Anti-diarrheal">Digestive</option>
+                                                <option value="Topical">Skin Care</option>
+                                                <option value="Vitamin">Supplements</option>
+                                                <option value="Sleep Aid">Sleep Support</option>
+                                                <option value="Laxative">Constipation Relief</option>
+                                            </select>
+                                            <label class="checkbox-label filter-checkbox">
+                                                <input type="checkbox" id="age-appropriate">
+                                                Age appropriate for me
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <button type="button" id="search-medicine-btn" class="btn btn--primary">Search</button>
+                                </div>
+
+                                <div class="search-results hidden" id="medicine-results">
+                                    <div class="medicine-info">
+                                        <div class="medicine-header">
+                                            <h3 id="medicine-name"></h3>
+                                            <div class="medicine-meta">
+                                                <div class="brand-names" id="brand-names"></div>
+                                                <div class="medicine-category" id="medicine-category"></div>
+                                            </div>
+                                        </div>
+
+                                        <div class="medicine-sections">
+                                            <div class="medicine-section">
+                                                <h4>📋 Indications (When to use)</h4>
+                                                <ul id="medicine-indications"></ul>
+                                            </div>
+
+                                            <div class="medicine-section">
+                                                <h4>🔬 Purpose & Mechanism</h4>
+                                                <p id="medicine-purpose"></p>
+                                            </div>
+
+                                            <div class="medicine-section">
+                                                <h4>💊 Dosing Information</h4>
+                                                <div id="medicine-dosing"></div>
+                                            </div>
+
+                                            <div class="medicine-section">
+                                                <h4>⚠️ Precautions & Warnings</h4>
+                                                <ul id="medicine-precautions"></ul>
+                                            </div>
+
+                                            <div class="medicine-section">
+                                                <h4>😐 Common Side Effects</h4>
+                                                <ul id="medicine-side-effects"></ul>
+                                            </div>
+
+                                            <div class="medicine-section warning-section">
+                                                <h4>🚨 Serious Warnings</h4>
+                                                <ul id="medicine-warnings"></ul>
+                                            </div>
+                                        </div>
+
+                                        <div class="age-gender-alerts" id="age-gender-alerts"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Symptom Checker Tab -->
+                <div class="tab-content" id="symptom-checker-tab">
+                    <div class="card">
+                        <div class="card__header">
+                            <h2>Intelligent Symptom Checker</h2>
+                            <p>Select your symptoms from our database of 66+ symptoms to get personalized medicine recommendations.</p>
+                        </div>
+                        <div class="card__body">
+                            <div class="symptom-input-section">
+                                <div class="form-group">
+                                    <label class="form-label" for="symptom-search">Enter or Select Symptoms</label>
+                                    <input type="text" id="symptom-search" class="form-control" placeholder="Type symptoms like 'headache', 'fever', 'cough'...">
+                                    <div class="search-suggestions" id="symptom-suggestions"></div>
+                                </div>
+                                
+                                <div class="common-symptoms">
+                                    <h4>Common Symptoms (Click to add)</h4>
+                                    <div class="symptom-chips">
+                                        <button class="symptom-chip" onclick="app.addSymptom('headache')">Headache</button>
+                                        <button class="symptom-chip" onclick="app.addSymptom('fever')">Fever</button>
+                                        <button class="symptom-chip" onclick="app.addSymptom('cough')">Cough</button>
+                                        <button class="symptom-chip" onclick="app.addSymptom('runny_nose')">Runny Nose</button>
+                                        <button class="symptom-chip" onclick="app.addSymptom('muscle_pain')">Muscle Pain</button>
+                                        <button class="symptom-chip" onclick="app.addSymptom('nausea')">Nausea</button>
+                                        <button class="symptom-chip" onclick="app.addSymptom('heartburn')">Heartburn</button>
+                                        <button class="symptom-chip" onclick="app.addSymptom('insomnia')">Insomnia</button>
+                                    </div>
+                                </div>
+
+                                <div class="selected-symptoms" id="selected-symptoms"></div>
+                                <button type="button" id="check-symptoms-btn" class="btn btn--primary btn--lg">Get Medicine Recommendations</button>
+                            </div>
+
+                            <div class="symptom-results hidden" id="symptom-results">
+                                <div class="recommendations-section">
+                                    <h3>🎯 Medicine Recommendations</h3>
+                                    <div id="medicine-recommendations"></div>
+                                </div>
+
+                                <div class="when-to-see-doctor">
+                                    <h4>⚠️ When to See a Doctor Immediately</h4>
+                                    <ul>
+                                        <li>Symptoms persist for more than 3-5 days without improvement</li>
+                                        <li>Symptoms worsen despite appropriate treatment</li>
+                                        <li>You experience severe side effects from medications</li>
+                                        <li>Fever exceeds 103°F (39.4°C) or persists more than 3 days</li>
+                                        <li>Difficulty breathing or chest pain</li>
+                                        <li>Signs of severe allergic reaction (swelling, difficulty breathing)</li>
+                                        <li>You have underlying health conditions or take other medications</li>
+                                        <li>You are pregnant, breastfeeding, or treating a child</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Categories Tab -->
+                <div class="tab-content" id="categories-tab">
+                    <div class="card">
+                        <div class="card__header">
+                            <h2>Medicine Categories</h2>
+                            <p>Browse medicines by category to find what you need.</p>
+                        </div>
+                        <div class="card__body">
+                            <div class="categories-grid" id="categories-grid">
+                                <!-- Categories will be populated by JavaScript -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Safety & Emergency Tab -->
+                <div class="tab-content" id="safety-tab">
+                    <div class="safety-content">
+                        <div class="emergency-section">
+                            <div class="card emergency-card">
+                                <div class="card__header">
+                                    <h2>🚨 Emergency Information</h2>
+                                </div>
+                                <div class="card__body">
+                                    <div class="emergency-info">
+                                        <h3>Call 911 IMMEDIATELY if you experience:</h3>
+                                        <ul class="emergency-list">
+                                            <li>Difficulty breathing or shortness of breath</li>
+                                            <li>Chest pain or pressure</li>
+                                            <li>Severe allergic reactions (swelling of face, throat, tongue)</li>
+                                            <li>Loss of consciousness or fainting</li>
+                                            <li>Severe bleeding that won't stop</li>
+                                            <li>Signs of stroke (sudden weakness, confusion, speech problems)</li>
+                                            <li>Signs of heart attack (crushing chest pain, arm pain, nausea)</li>
+                                            <li>Severe head injury or trauma</li>
+                                            <li>Overdose of any medication</li>
+                                        </ul>
+                                        <div class="emergency-contact">
+                                            <strong>Emergency: 911</strong><br>
+                                            <strong>Poison Control: 1-800-222-1222</strong>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="disclaimer-content">
+                            <div class="disclaimer-section">
+                                <h3>⚠️ Important Medical Disclaimer</h3>
+                                <p>This application provides general information about medicines and is intended for educational purposes only. It is <strong>NOT</strong> a substitute for professional medical advice, diagnosis, or treatment.</p>
+                                
+                                <h4>Your Responsibility</h4>
+                                <ul>
+                                    <li>Always consult with a qualified healthcare provider before taking any medication</li>
+                                    <li>You are solely responsible for decisions regarding your medical care</li>
+                                    <li>This app cannot replace the expertise of medical professionals</li>
+                                    <li>Medicine information may not be complete or current</li>
+                                    <li>Individual reactions to medications can vary significantly</li>
+                                </ul>
+                            </div>
+
+                            <div class="disclaimer-section">
+                                <h3>🔒 Data Privacy & Security</h3>
+                                <ul>
+                                    <li>No personal information is stored permanently on servers</li>
+                                    <li>All data is kept in browser memory during your session only</li>
+                                    <li>No cookies or tracking technologies are used</li>
+                                    <li>Your information is not shared with third parties</li>
+                                    <li>Data is cleared when you close your browser</li>
+                                </ul>
+                            </div>
+
+                            <div class="disclaimer-section">
+                                <h3>📋 Application Limitations</h3>
+                                <ul>
+                                    <li>Information is based on general medical databases and references</li>
+                                    <li>Does not account for all possible medical conditions or interactions</li>
+                                    <li>Cannot predict individual reactions to medications</li>
+                                    <li>Drug interactions are not comprehensively covered</li>
+                                    <li>Dosing information is general guidance only</li>
+                                    <li>Not suitable for emergency medical situations</li>
+                                </ul>
+                            </div>
+
+                            <div class="disclaimer-section">
+                                <h3>✅ Proper Usage Guidelines</h3>
+                                <ul>
+                                    <li>Use this app as a starting point for research and education</li>
+                                    <li>Always verify information with healthcare providers</li>
+                                    <li>Report any adverse reactions to your doctor immediately</li>
+                                    <li>Keep original medication packaging and follow labeled instructions</li>
+                                    <li>Never exceed recommended dosages</li>
+                                    <li>Store medications properly and check expiration dates</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+
+        <!-- Success/Error Messages -->
+        <div class="message-container" id="message-container"></div>
+
+        <!-- Loading Overlay -->
+        <div class="loading-overlay hidden" id="loading-overlay">
+            <div class="loading-spinner"></div>
+            <div class="loading-text">Loading...</div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
